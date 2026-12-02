@@ -1,0 +1,8 @@
+{
+  "name": "My Bodywise Journey",
+  "description": "Personalised progress tracking, routine management, and self-reported outcome insights for Be Bodywise skincare and haircare routines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
